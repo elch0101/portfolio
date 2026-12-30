@@ -55,7 +55,7 @@ language = one more `copy.<xx>.js` registered on `COPY` and loaded in
 | `#about`        | about         |
 | `#process`      | how I work    |
 | `#resume`       | résumé (printable) |
-| `#<study.key>`  | case study (`bettercloud`, `leadgenius`, `sender`, `selimex`, `la_fruteria`) |
+| `#<study.key>`  | case study (`roc360`, `bettercloud`, `leadgenius`, `sender`, `selimex`, `la_fruteria`) |
 | anything else   | 404 screen    |
 
 "Work" in the nav is not a page; it scrolls to `[data-anchor="work"]` on home.

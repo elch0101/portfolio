@@ -49,7 +49,7 @@ COPY.es = {
   hero: {
     eyebrow: 'Senior Product Manager · SaaS B2B · CDMX',
     h1: ['{pmYearsWordCap} años eliminando ', ' del software que la gente usa todos los días.'],
-    p: 'Me especializo en lo que nadie ve, pero todos sufren cuando falla: integraciones, automatización de procesos y, más recientemente, reportes con IA. He trabajado en startups de la Ciudad de México y en una empresa SaaS enterprise. Antes de reunirme con ingeniería ya leí la documentación de la API, y mis queries de SQL los hago yo.',
+    p: 'Me especializo en lo que nadie ve, pero todos sufren cuando falla: integraciones, automatización de procesos y, más recientemente, IA que lee los documentos que nadie quiere revisar a mano. He trabajado en startups de la Ciudad de México, en una empresa SaaS enterprise y en una fintech de crédito inmobiliario. Antes de reunirme con ingeniería ya leí la documentación de la API, y mis queries de SQL los hago yo.',
     see: 'Ver proyectos',
     download: 'Descargar CV'
   },
@@ -195,17 +195,17 @@ COPY.es = {
     school: 'Universidad Iberoamericana · {gradYear}',
     languages: 'Idiomas · Español (nativo) | Inglés (C1/C2)',
     jobs: [
-      { title: 'Senior Product Manager, Roc360', meta: 'oct 2026 – actual · Ciudad de México (remoto)', bullets: [
-        'Lidero ISSAC (Insurance, Special Services and Closings) en una fintech que presta a inversionistas inmobiliarios. 7 ingenieros y 3 stakeholders de negocio, construyendo para los equipos internos que llevan un crédito de la aprobación al cierre.',
-        'Ayudo a definir un proceso de producto compartido para un equipo de PMs en crecimiento y acompaño a los PMs del equipo. Escribí el plan y lo estoy implementando con el equipo.',
-        'Construí un mapa de puntos de dolor que cruza los tickets de soporte por categoría con el trabajo de ingeniería en Asana (lanzado, en curso, en backlog). Si siguen llegando tickets después de lanzar una solución, marca el problema como abierto. Hoy lo usa buena parte del equipo.',
-        'Automatizo los pasos manuales del proceso de cierre: actualización de fechas, cambios de estatus, correos y comunicación con los acreditados.'
+      { title: 'Senior Product Manager, Roc360', meta: 'oct 2026 – actual · Ciudad de México', bullets: [
+        'Lancé una revisión con IA de los estados de liquidación (HUDs), de la definición del problema a producción en 6 semanas. Extrae los datos de cada documento, los compara con los del crédito y el fondeo, y marca las discrepancias. Reemplazó una primera revisión manual, línea por línea, de un equipo de 8 a 9 personas.',
+        'Responsable de 7 mejoras de cierre y fondeo lanzadas en una sola versión, incluido un registro de cambios que muestra a los abogados qué términos del crédito cambiaron, para que ya no tengan que volver a revisar todos los documentos.',
+        'Corregí una regla de fondeo que detenía créditos con una recertificación de avalúo vigente.',
+        'Responsable de producto del equipo de cierres, seguros y administración especial de créditos (special servicing), en colaboración con operaciones, legal e ingeniería. Escribí los PRDs de firma electrónica para paquetes de cierre de 140 a 200 páginas y de un nuevo flujo de fondeo warehouse con un banco global, ambos en planeación.'
       ]},
       { title: 'Product Manager, BetterCloud', meta: 'dic 2023 – sep 2026 · Ciudad de México', bullets: [
         'Replanteé la forma de construir integraciones: de desarrollos a la medida para un cliente a soluciones con cobertura para toda la plataforma. Analicé las necesidades de toda la base de clientes, lancé más de 10 acciones de automatización en más de 30 integraciones y aumenté ~15% la adopción de automatizaciones.',
         'Resolví un problema de fondo en el manejo de identidades: los flujos no reconocían a usuarios con correos secundarios. Rediseñé la lógica para unir perfiles y agregué controles manuales para administradores, con lo que se cerró uno de los problemas más recurrentes en soporte.',
         'Cambié los mensajes de error genéricos por diagnósticos claros que explican qué falló y cómo resolverlo. Los tickets de soporte relacionados con flujos bajaron ~35%.',
-        'Desarrollé una capa de reportes con IA que permite a los equipos de TI consultar datos de cumplimiento, ROI y adopción en lenguaje natural, y llevé su beta con clientes enterprise.',
+        'Desarrollé una capa de reportes con IA que permite a los equipos de TI consultar datos de cumplimiento, ROI y adopción en lenguaje natural. Se lanzó en beta para clientes enterprise.',
         'Diseñé un modelo de puntuación ponderado para priorizar el roadmap, que reemplazó un proceso basado principalmente en la intuición. Hoy lo usan varios PMs de la organización.'
       ]},
       { title: 'Product Manager, LeadGenius', meta: 'oct 2022 – sep 2023 · Ciudad de México · Promovido desde Jr. PM', bullets: [
@@ -232,12 +232,12 @@ COPY.es = {
     {
       key: 'roc360', name: 'Roc360', url: 'roc360.com', dates: 'oct 2026 – actual',
       role: 'Senior Product Manager',
-      teaser: 'Llegué a una fintech de crédito inmobiliario, aprendí el ciclo del crédito desde soporte y empecé a automatizar el cierre.',
-      context: 'Roc360 es una fintech que presta a inversionistas inmobiliarios para que hagan crecer su negocio. Lidero ISSAC (Insurance, Special Services and Closings), con 7 ingenieros y 3 stakeholders de negocio. Casi todo lo que construimos es para los equipos internos que llevan un crédito de la aprobación al cierre.',
+      teaser: 'Llevé la revisión con IA de estados de liquidación de la definición del problema a producción en 6 semanas, en una fintech de crédito inmobiliario. Después seguí con cierres y fondeo.',
+      context: 'Roc360 es una fintech que presta a inversionistas inmobiliarios para que hagan crecer su negocio. Soy responsable de producto del equipo de cierres, seguros y administración especial de créditos (special servicing), con 7 ingenieros y 3 stakeholders de negocio. Casi todo lo que construimos es para los equipos internos que llevan un crédito de la aprobación al cierre.',
       outcomes: [
-        { value: '3 áreas', label: 'seguros, servicios especiales y cierres' },
-        { value: '7 + 3', label: 'ingenieros y stakeholders de negocio' },
-        { value: 'Mes 1', label: 'mapa de puntos de dolor en uso en todo el equipo' }
+        { value: '6 semanas', label: 'de la definición del problema a producción en la revisión con IA' },
+        { value: '8–9 personas', label: 'ya no hacen la primera revisión línea por línea' },
+        { value: '7 en 1', label: 'mejoras de cierre y fondeo en una sola versión' }
       ],
       chapters: [
         { date: 'oct 2026', title: 'Conocer el producto', body: [
@@ -248,13 +248,21 @@ COPY.es = {
           'Construí una herramienta que agrupa los tickets de soporte por categoría y los cruza con el trabajo de ingeniería en Asana: lanzado, en curso o todavía en backlog.',
           'Si una solución sale y los tickets siguen llegando, marca el problema como abierto. Lanzar no es la meta; la meta es que soporte deje de recibir ese ticket. Hoy lo usa buena parte del equipo.'
         ]},
+        { date: 'Lanzado', title: 'Revisión con IA de estados de liquidación', body: [
+          'Cada estado de liquidación (HUD) pasaba por una primera revisión manual, línea por línea, de un equipo de 8 a 9 personas. Pasamos de definir ese problema a tener la solución en producción en 6 semanas.',
+          'La IA extrae los datos de cada documento, los compara con los del crédito y el fondeo, y marca las discrepancias. El equipo empieza por las alertas y no por la primera línea.'
+        ]},
+        { date: 'Lanzado', title: 'Menos motivos para volver a revisar', body: [
+          'Estuve a cargo de 7 mejoras de cierre y fondeo que salieron en una sola versión. Una es un registro de cambios que muestra a los abogados qué términos del crédito cambiaron, para que ya no tengan que volver a revisar todos los documentos.',
+          'También corregí una regla de fondeo que detenía créditos con una recertificación de avalúo vigente.'
+        ]},
         { date: 'Ahora', title: 'Un proceso compartido', body: [
           'El equipo de producto está creciendo. Parte de mi rol es ayudar a definir un proceso compartido y acompañar a los demás PMs en el camino.',
           'El plan ya está escrito y lo estamos implementando juntos.'
         ]},
-        { date: 'Siguiente', title: 'Automatizar el cierre', body: [
-          'Los cierres dependen de pasos manuales: actualizar fechas, cambiar estatus, mandar correos y comunicarse con los acreditados, todo a mano.',
-          'Es lo primero que estoy automatizando.'
+        { date: 'Siguiente', title: 'Firma electrónica y fondeo warehouse', body: [
+          'Los paquetes de cierre tienen entre 140 y 200 páginas. Escribí el PRD para firmarlos electrónicamente, en colaboración con operaciones, legal e ingeniería.',
+          'También escribí el PRD de un nuevo flujo de fondeo warehouse con un banco global. Ambos están en planeación.'
         ]}
       ]
     },
@@ -384,7 +392,7 @@ COPY.es = {
   ],
 
   timeline: [
-    { key: 'roc360', dates: 'oct 2026 – actual', employer: 'Roc360', role: 'Senior Product Manager', note: 'Seguros, servicios especiales y cierres en una fintech de crédito inmobiliario. Ayudo a definir el proceso de producto del equipo y a automatizar el cierre.' },
+    { key: 'roc360', dates: 'oct 2026 – actual', employer: 'Roc360', role: 'Senior Product Manager', note: 'Cierres, seguros y administración especial de créditos en una fintech de crédito inmobiliario. Lancé una revisión con IA de estados de liquidación en 6 semanas, de la definición del problema a producción.' },
     { key: 'bettercloud', dates: 'dic 2023 – sep 2026', employer: 'BetterCloud', role: 'Product Manager', note: 'Integraciones y automatización para equipos de TI. Llevé una beta de reportes con IA con clientes enterprise.' },
     { key: 'leadgenius', dates: 'oct 2022 – sep 2023', employer: 'LeadGenius', role: 'Jr. Product Manager → Product Manager', note: 'A cargo de la extensión que lleva perfiles de LinkedIn y CRMs a las campañas. Me promovieron a PM antes de cumplir el año.' },
     { key: 'sender', dates: 'dic 2021 – oct 2022', employer: 'Sender', role: 'Project Manager → Product Manager', note: 'Recibí una plataforma de paquetería de marca blanca y le di identidad y roadmap propios.' },

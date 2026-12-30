@@ -54,7 +54,7 @@ COPY.en = {
   hero: {
     eyebrow: 'Senior Product Manager · B2B SaaS · Mexico City',
     h1: ['{pmYearsWordCap} years cutting the ', ' out of the software people use.'],
-    p: 'I work on the plumbing most people never see: integrations, workflow automation and, lately, AI reporting. I\'ve done it at small startups in Mexico City and at an enterprise SaaS company. I read the API docs before the engineering meeting and write my own SQL.',
+    p: 'I work on the plumbing most people never see: integrations, workflow automation and, lately, AI that reads the documents nobody wants to check by hand. I\'ve done it at small startups in Mexico City, an enterprise SaaS company and a real estate lender. I read the API docs before the engineering meeting and write my own SQL.',
     see: 'See the work',
     download: 'Download résumé'
   },
@@ -201,17 +201,17 @@ COPY.en = {
     school: 'Universidad Iberoamericana · {gradYear}',
     languages: 'Languages · Spanish (native) | English (C1/C2)',
     jobs: [
-      { title: 'Senior Product Manager, Roc360', meta: 'Oct 2026 – Present · Mexico City (remote)', bullets: [
-        'Lead ISSAC (Insurance, Special Services and Closings) at a fintech that lends to real estate investors. 7 engineers and 3 business stakeholders, building for the internal teams that take a loan from approval to close.',
-        'Shaping a shared product process for a growing PM team and mentoring PMs on the team. Wrote the plan and am rolling it out with the team.',
-        'Built a pain-point map that cross-references support tickets by category against engineering work in Asana (shipped, in progress, backlog). When tickets keep coming after a fix ships, it flags the problem as still open. Widely used across the team.',
-        'Automating the manual steps in the closing pipeline: date updates, status changes, emails and borrower communications.'
+      { title: 'Senior Product Manager, Roc360', meta: 'Oct 2026 – Present · Mexico City', bullets: [
+        'Shipped AI-powered review of settlement statements (HUDs), from problem definition to production in 6 weeks. It extracts each document, checks it against loan and funding data, and flags mismatches, replacing a line-by-line manual first pass by an 8–9 person team.',
+        'Owned 7 closing and funding improvements shipped in one release, including a change log that shows attorneys which loan terms changed, so they no longer re-review every document.',
+        'Fixed a funding rule that was holding back loans with a valid appraisal recertification.',
+        'Own product for the closings, insurance, and special servicing pod, working with operations, legal, and engineering. Wrote the PRDs for e-signature on 140–200 page closing packages and a new warehouse funding workflow with a global bank, both now in planning.'
       ]},
       { title: 'Product Manager, BetterCloud', meta: 'Dec 2023 – Sep 2026 · Mexico City', bullets: [
         'Overhauled how integrations were built: moved from one-off customer requests to full-coverage platform builds. Researched action needs across the customer base, shipped 10+ automation actions across 30+ integrations, and drove ~15% growth in automation adoption.',
         'Fixed a systemic identity matching bug where users with secondary emails weren’t recognized by workflows. Rearchitected the merge logic and added manual admin controls, resolving one of the most persistent pain points in the support queue.',
         'Replaced generic error messages with specific, admin-readable diagnostics that told customers what went wrong and how to fix it. Reduced workflow-related support tickets by ~35%.',
-        'Built an AI reporting layer for IT teams that lets users query compliance, ROI, and adoption data through natural language, and ran its beta with enterprise customers.',
+        'Built an AI reporting layer for IT teams that lets users query compliance, ROI, and adoption data through natural language. Released in beta to enterprise customers.',
         'Built a weighted scoring model for roadmap prioritization, replacing a largely gut-feel process. Adopted by multiple PMs across the product org.'
       ]},
       { title: 'Product Manager, LeadGenius', meta: 'Oct 2022 – Sep 2023 · Mexico City · Promoted from Jr. PM', bullets: [
@@ -240,12 +240,12 @@ COPY.en = {
     {
       key: 'roc360', name: 'Roc360', url: 'roc360.com', dates: 'Oct 2026 – Present',
       role: 'Senior Product Manager',
-      teaser: 'Joined a real estate lender, learned the loan lifecycle from the support queue up, and started automating the closing pipeline.',
-      context: 'Roc360 is a fintech that lends to real estate investors so they can grow their business. I lead ISSAC (Insurance, Special Services and Closings), with 7 engineers and 3 business stakeholders. Most of what we build is for the internal teams that take a loan from approval to close.',
+      teaser: 'Took AI review of settlement statements from problem definition to production in 6 weeks at a real estate lender, then kept going on closings and funding.',
+      context: 'Roc360 is a fintech that lends to real estate investors so they can grow their business. I own product for the closings, insurance and special servicing pod, with 7 engineers and 3 business stakeholders. Most of what we build is for the internal teams that take a loan from approval to close.',
       outcomes: [
-        { value: '3 areas', label: 'insurance, special services and closings' },
-        { value: '7 + 3', label: 'engineers and business stakeholders' },
-        { value: 'Month 1', label: 'pain-point map in use across the team' }
+        { value: '6 weeks', label: 'from problem definition to production for AI statement review' },
+        { value: '8–9 people', label: 'no longer doing the first pass line by line' },
+        { value: '7 in 1', label: 'closing and funding improvements, one release' }
       ],
       chapters: [
         { date: 'Oct 2026', title: 'Learning the product', body: [
@@ -256,13 +256,21 @@ COPY.en = {
           'I built a tool that groups support tickets by category and cross-references them against engineering work in Asana: shipped, in progress or still in the backlog.',
           'If a fix ships and the tickets keep coming, it flags the pain point as still open. Shipping isn’t the finish line; a quiet queue is. It’s now widely used across the team.'
         ]},
+        { date: 'Shipped', title: 'AI review of settlement statements', body: [
+          'Every settlement statement (HUD) got a manual first pass, line by line, from a team of 8–9 people. We went from defining that problem to running in production in 6 weeks.',
+          'The AI extracts each document, checks it against loan and funding data and flags the mismatches. The team starts from the flags instead of from line one.'
+        ]},
+        { date: 'Shipped', title: 'Fewer reasons to re-review', body: [
+          'I owned 7 closing and funding improvements that went out in one release. One is a change log that shows attorneys which loan terms changed, so they no longer re-review every document.',
+          'I also fixed a funding rule that was holding back loans with a valid appraisal recertification.'
+        ]},
         { date: 'Now', title: 'A shared product process', body: [
           'The product team is growing. Part of my role is to help shape a shared process and support the other PMs along the way.',
           'The plan is written, and we’re rolling it out together.'
         ]},
-        { date: 'Next', title: 'Automating the closing pipeline', body: [
-          'Closings run on manual steps: date updates, status changes, emails and borrower communications, each one moved by hand.',
-          'That’s the first place I’m automating.'
+        { date: 'Next', title: 'E-signature and warehouse funding', body: [
+          'Closing packages run 140–200 pages. I wrote the PRD for signing them electronically, working with operations, legal and engineering.',
+          'I also wrote the PRD for a new warehouse funding workflow with a global bank. Both are in planning.'
         ]}
       ]
     },
@@ -392,7 +400,7 @@ COPY.en = {
   ],
 
   timeline: [
-    { key: 'roc360', dates: 'Oct 2026 – Present', employer: 'Roc360', role: 'Senior Product Manager', note: 'Insurance, special services and closings at a real estate lender. Helping shape the team’s product process and automating the closing pipeline.' },
+    { key: 'roc360', dates: 'Oct 2026 – Present', employer: 'Roc360', role: 'Senior Product Manager', note: 'Closings, insurance and special servicing at a real estate lender. Shipped AI review of settlement statements in 6 weeks, from problem definition to production.' },
     { key: 'bettercloud', dates: 'Dec 2023 – Sep 2026', employer: 'BetterCloud', role: 'Product Manager', note: 'Integrations and workflow automation for IT teams. Ran an AI reporting beta with enterprise customers.' },
     { key: 'leadgenius', dates: 'Oct 2022 – Sep 2023', employer: 'LeadGenius', role: 'Jr. Product Manager → Product Manager', note: 'Owned the browser extension that pulls prospect profiles from LinkedIn and CRMs into campaigns. Promoted to PM within the year.' },
     { key: 'sender', dates: 'Dec 2021 – Oct 2022', employer: 'Sender', role: 'Project Manager → Product Manager', note: 'Inherited a white-label parcel platform and gave it a look and a roadmap of its own.' },
